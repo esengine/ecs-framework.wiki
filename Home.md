@@ -1,1 +1,7 @@
-Welcome to the egret-framework wiki!
+egret-framework 致力于集成有关于游戏中常用的操作
+
+- 网络
+- 资源管理
+- 场景管理
+- UI管理
+- 常用的帮助类
