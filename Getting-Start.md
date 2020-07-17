@@ -24,10 +24,6 @@
 在您的libs下应有这样的结构
 ```
 -- libs
----- fairygui
------- fairygui.js
------- fairygui.d.ts
------- fariygui.min.js
 ---- framework
 ------ framework.js
 ------ framework.d.ts
