@@ -36,14 +36,12 @@
 
 ### 初始化框架
 
-框架的主要类为 SceneManager。
+框架的主要类为 `es.Core`。通过主类继承 es.Core 来初始化框架
 
 ```ts
-public static manager: SceneManager;
-
-protected createChildren(): void {
-    // ... 省略
-    // 初始化框架管理器
-    Main.manager = new SceneManager(this.stage);
+class Main extends es.Core {
+    protected initialize() {
+        // 初始化游戏逻辑
+    }
 }
 ```
