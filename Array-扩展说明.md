@@ -1,5 +1,3 @@
-Extension 类中包含对多种数据类型的扩展
-
 # Array 扩展
 
 - findIndex
