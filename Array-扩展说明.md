@@ -196,7 +196,7 @@ let data = array.orderBy(a => {return a.id;});
 > data 输出 `[{id: 1, name: "john", score: 100},{id: 2, name: "json", score: 90},{id: 4, name: "jom", score: 60},{id: 5, name: "jom", score: 10}]`
 
 - orderByDescending
-
+排序（降序）
 ```ts
 let array = [
    {id: 2, name: "json", score: 90},
