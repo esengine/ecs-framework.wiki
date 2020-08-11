@@ -5,7 +5,7 @@
 
 [egret](https://www.egret.com/): 5.2.33(理论上5.x版本都支持)
 
-[long.js](https://github.com/esengine/egret-framework/releases): release中可下载 
+[long.js](https://github.com/esengine/egret-framework/releases/tag/1.0.3): release中可下载 
 
 ### 依赖库使用
 打开 egretProperties.json 在 `modules` 中写入
