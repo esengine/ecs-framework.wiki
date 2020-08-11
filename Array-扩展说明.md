@@ -1,6 +1,6 @@
 # Array 扩展
 
-- findIndex
+### findIndex
 用于获取满足表达式的数组元素索引
 
 ```ts
@@ -14,7 +14,7 @@ let index = array.findIndex(a => {return a.id == 1;});
 ```
 > index输出`1`
 
-- any
+### any
 用于判断是否存在满足表达式的数组元素
 
 ```ts
@@ -28,7 +28,7 @@ let exist = array.any(a => {return a.id == 1;});
 ```
 > exist输出`true`
 
-- firstOrDefault
+### firstOrDefault
 获取满足表达式的第一个或默认数组元素
 如果找不到则返回null
 
@@ -43,10 +43,10 @@ let data = array.firstOrDefault(a => {return a.id == 1;});
 ```
 > data 输出 `{id: 1, name: "john"}`
 
-- find
+### find
 获取满足表达式的第一个数组元素 等同于`firstOrDefault`
 
-- where
+### where
 筛选满足表达式的数组元素
 
 ```ts
@@ -62,7 +62,7 @@ let data = array.where(a => {return a.name == "jom";});
 
 > data 输出 `[{id: 4, name: "jom"}, {id: 5, name: "jom}]`
 
-- count
+### count
 获取满足表达式的数组元素的计数
 
 ```ts
@@ -78,11 +78,11 @@ let data = array.count(a => {return a.score;});
 
 > data 输出 `260`
 
-- findAll
+### findAll
 获取满足表达式的数组元素的数组 等同于 `where`
 
 
-- contains
+### contains
 是否有获取满足表达式的数组元素
 
 ```ts
@@ -98,7 +98,7 @@ let data = array.contains(array[0]);
 
 > data 输出 `true`
 
-- removeAll
+### removeAll
 移除满足表达式的数组元素
 
 ```ts
@@ -114,7 +114,7 @@ array.removeAll(a => {return a.name == "jom";});
 
 > array 输出 `[{id: 2, name: "json", score: 90},{id: 1, name: "john", score: 100}]`
 
-- remove
+### remove
 移除数组元素
 
 ```ts
@@ -131,7 +131,7 @@ let result = array.remove(array[2]);
 > result 输出 `true`
 > array 输出 `[{id: 2, name: "json", score: 90},{id: 1, name: "john", score: 100},{id: 5, name: "jom", score: 10}]`
 
-- removeAt
+### removeAt
 移除特定索引数组元素
 
 ```ts
@@ -147,7 +147,7 @@ array.removeAt(2);
 
 > array 输出 `[{id: 2, name: "json", score: 90},{id: 1, name: "john", score: 100},{id: 5, name: "jom", score: 10}]`
 
-- removeRange
+### removeRange
 移除范围数组元素
 
 ```ts
@@ -163,7 +163,7 @@ array.removeRange(2, 1);
 
 > array 输出 `[{id: 2, name: "json", score: 90},{id: 1, name: "john", score: 100},{id: 5, name: "jom", score: 10}]`
 
-- select
+### select
 获取通过选择器转换的数组
 
 ```ts
@@ -179,7 +179,7 @@ let data = array.select(a => {return a.id;});
 
 > data 输出 `[2, 1, 4, 5]`
 
-- orderBy
+### orderBy
 排序（升序）
 
 ```ts
@@ -195,7 +195,7 @@ let data = array.orderBy(a => {return a.id;});
 
 > data 输出 `[{id: 1, name: "john", score: 100},{id: 2, name: "json", score: 90},{id: 4, name: "jom", score: 60},{id: 5, name: "jom", score: 10}]`
 
-- orderByDescending
+### orderByDescending
 排序（降序）
 ```ts
 let array = [
@@ -210,7 +210,7 @@ let data = array.orderByDescending(a => {return a.id;});
 
 > data 输出 `[{id: 5, name: "jom", score: 10},{id: 4, name: "jom", score: 60},{id: 2, name: "json", score: 90},{id: 1, name: "john", score: 100}]`
 
-- groupBy
+### groupBy
 分组
 
 ```ts
@@ -221,7 +221,7 @@ let data = array.groupBy(Math.floor);
 
 > data 输出 `{"4": [4.2], "6": [6.1, 6.3]}`
 
-- sum
+### sum
 求和
 
 ```ts
