@@ -5,8 +5,6 @@
 
 [egret](https://www.egret.com/): 5.2.33(理论上5.x版本都支持)
 
-[long.js](https://github.com/esengine/egret-framework/releases/tag/1.0.3): 1.0.3发布更新中可下载 
-
 ### 依赖库使用
 打开 egretProperties.json 在 `modules` 中写入
 
@@ -14,10 +12,6 @@
 {
       "name": "framework",
       "path": "./libs/framework"
-},
-{
-      "name": "long",
-      "path": "./libs/long"
 }
 ```
 
@@ -28,10 +22,6 @@
 ------ framework.js
 ------ framework.d.ts
 ------ framework.min.js
----- long
------- long.js
------- long.d.ts
------- long.min.js
 ```
 
 ### 初始化框架
