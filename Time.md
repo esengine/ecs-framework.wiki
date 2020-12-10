@@ -1,0 +1,1 @@
+Time提供了对`deltaTime`、`unscaledDeltaTime`、`timeScale`和其他一些有用属性的简单、静态访问。为了方便使用，它还提供了一个`altDeltaTime/altTimeScale`，这样你就可以拥有多个不同的时间线，而不必自己管理它们。
